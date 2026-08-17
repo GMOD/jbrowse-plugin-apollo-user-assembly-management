@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    // Environment Settings
+    "module": "esnext",
+    "target": "esnext",
+    "moduleResolution": "bundler",
+    "types": [],
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+    "resolveJsonModule": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": false,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+
+    "rootDir": "./src/client",
+    "noEmit": true,
+  },
+  "include": ["./src/client"],
+  "exclude": ["**/dist/"],
+  "references": [{ "path": "./tsconfig.node.json" }],
+}

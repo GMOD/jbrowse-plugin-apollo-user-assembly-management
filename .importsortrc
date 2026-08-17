@@ -1,0 +1,6 @@
+{
+  ".js, .jsx, .cjs, .ts, .tsx": {
+    "style": "module",
+    "parser": "typescript"
+  }
+}

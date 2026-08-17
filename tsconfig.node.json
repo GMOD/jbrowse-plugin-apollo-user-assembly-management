@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    // Environment Settings
+    "module": "nodenext",
+    "target": "esnext",
+    "lib": ["esnext"],
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+
+    "composite": true,
+    "allowJs": true,
+    "noEmit": false,
+    "outDir": "./conf",
+  },
+  "include": [
+    "./*.js",
+    "./.*.js",
+    "./*.mjs",
+    "./.*.mjs",
+    "./*.cjs",
+    "./.*.cjs",
+    "./rolldown/*.mjs",
+  ],
+}

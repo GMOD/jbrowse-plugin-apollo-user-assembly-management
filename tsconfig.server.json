@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    // Environment Settings
+    "module": "nodenext",
+    "target": "esnext",
+    "moduleResolution": "nodenext",
+    "lib": ["esnext"],
+    "types": ["node"],
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options
+    "noUncheckedIndexedAccess": false,
+
+    // Recommended Options
+    "strict": true,
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true,
+
+    "composite": true,
+    "incremental": true,
+    "outDir": "./dist/server",
+    "rootDir": "./src/server",
+    "tsBuildInfoFile": "./dist/server/tsconfig.tsbuildinfo",
+  },
+  "include": ["./src/server"],
+  "exclude": ["**/*.test.ts"],
+}
